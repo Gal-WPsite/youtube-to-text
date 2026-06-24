@@ -1,0 +1,17 @@
+# Python venv built by scripts/setup.sh (large — never commit)
+.venv/
+__pycache__/
+*.pyc
+
+# Secrets — API keys must never be committed
+.env
+
+# Transcription outputs (user content)
+transcripts/
+
+# Downloaded models / caches / intermediate audio
+models/
+*.wav
+
+# macOS
+.DS_Store
